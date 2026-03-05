@@ -1,0 +1,420 @@
+[
+  {
+    "substance": "b1",
+    "losses_mo": { "min": 10, "max": 10, "note": "удаления богатых витаминами частей" },
+    "cooking_methods": {
+      "boiling": { "min": 40, "max": 40, "note": "" },
+      "frying": { "min": 30, "max": 30, "note": "" },
+      "stewing": { "min": 40, "max": 40, "note": "" },
+      "baking": { "min": 30, "max": 30, "note": "" },
+      "poaching": { "min": 25, "max": 25, "note": "" }
+    }
+  },
+  {
+    "substance": "b2",
+    "losses_mo": { "min": 10, "max": 10, "note": "удаления богатых витаминами частей" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 15, "max": 15, "note": "" },
+      "stewing": { "min": 25, "max": 25, "note": "" },
+      "baking": { "min": 20, "max": 20, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "pp",
+    "losses_mo": { "min": 5, "max": 5, "note": "удаления богатых витаминами частей" },
+    "cooking_methods": {
+      "boiling": { "min": 30, "max": 30, "note": "" },
+      "frying": { "min": 15, "max": 15, "note": "" },
+      "stewing": { "min": 25, "max": 25, "note": "" },
+      "baking": { "min": 15, "max": 15, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "b4",
+    "losses_mo": { "min": 5, "max": 5, "note": "удаления богатых витаминами частей" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 15, "max": 15, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 15, "max": 15, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "b5",
+    "losses_mo": { "min": 10, "max": 10, "note": "удаления богатых витаминами частей" },
+    "cooking_methods": {
+      "boiling": { "min": 30, "max": 30, "note": "" },
+      "frying": { "min": 25, "max": 25, "note": "" },
+      "stewing": { "min": 35, "max": 35, "note": "" },
+      "baking": { "min": 30, "max": 30, "note": "" },
+      "poaching": { "min": 20, "max": 20, "note": "" }
+    }
+  },
+  {
+    "substance": "b6",
+    "losses_mo": { "min": 10, "max": 10, "note": "удаления богатых витаминами частей" },
+    "cooking_methods": {
+      "boiling": { "min": 25, "max": 25, "note": "" },
+      "frying": { "min": 20, "max": 20, "note": "" },
+      "stewing": { "min": 30, "max": 30, "note": "" },
+      "baking": { "min": 25, "max": 25, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "b8",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 25, "max": 25, "note": "" },
+      "frying": { "min": 20, "max": 20, "note": "" },
+      "stewing": { "min": 25, "max": 25, "note": "" },
+      "baking": { "min": 20, "max": 20, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "b9",
+    "losses_mo": { "min": 20, "max": 20, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 80, "max": 80, "note": "Варка овощей может уничтожить до 80–90% этого витамина" },
+      "frying": { "min": 35, "max": 35, "note": "нестабильны при высоких температурах" },
+      "stewing": { "min": 50, "max": 50, "note": "" },
+      "baking": { "min": 40, "max": 40, "note": "" },
+      "poaching": { "min": 30, "max": 30, "note": "" }
+    }
+  },
+  {
+    "substance": "b12",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 20, "max": 20, "note": "" },
+      "stewing": { "min": 25, "max": 25, "note": "" },
+      "baking": { "min": 25, "max": 25, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "c",
+    "losses_mo": { "min": 20, "max": 20, "note": "разрушается при контакте с кислородом" },
+    "cooking_methods": {
+      "boiling": { "min": 50, "max": 70, "note": "в большом количестве воды потери максимальны, так как он вымывается в бульон." },
+      "frying": { "min": 35, "max": 35, "note": "разрушается очень быстро при нагревании" },
+      "stewing": { "min": 60, "max": 60, "note": "" },
+      "baking": { "min": 40, "max": 40, "note": "" },
+      "poaching": { "min": 30, "max": 30, "note": "" }
+    }
+  },
+  {
+    "substance": "d",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 25, "max": 25, "note": "значительные потери из-за окисления в горячем жире" },
+      "stewing": { "min": 25, "max": 25, "note": "" },
+      "baking": { "min": 20, "max": 20, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "a",
+    "losses_mo": { "min": 10, "max": 10, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 30, "max": 30, "note": "значительные потери из-за окисления в горячем жире" },
+      "stewing": { "min": 25, "max": 25, "note": "" },
+      "baking": { "min": 25, "max": 25, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "e",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 10, "max": 10, "note": "" },
+      "frying": { "min": 25, "max": 25, "note": "значительные потери из-за окирения в горячем жире" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 20, "max": 20, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "h",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 15, "max": 15, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 15, "max": 15, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "k2",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 15, "max": 15, "note": "" },
+      "frying": { "min": 20, "max": 20, "note": "значительные потери из-за окисления в горячем жире" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 15, "max": 15, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "ca",
+    "losses_mo": { "min": 5, "max": 5, "note": "очистка овощей" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 5, "max": 5, "note": "" },
+      "stewing": { "min": 10, "max": 10, "note": "" },
+      "baking": { "min": 5, "max": 5, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "mg",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 25, "max": 25, "note": "переход в раствор" },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 15, "max": 15, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "na",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 0, "max": 50, "note": "переход в раствор" },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "k",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 30, "max": 30, "note": "переход в раствор" },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "p",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 15, "max": 15, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "cl",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 0, "max": 50, "note": "переход в раствор" },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "s",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 15, "max": 15, "note": "при жарке мяса вместе с выделяющимся соком" },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 15, "max": 15, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "fe",
+    "losses_mo": { "min": 10, "max": 10, "note": "очистка овощей" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 15, "max": 15, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "zn",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 15, "max": 15, "note": "" },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 15, "max": 15, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "i",
+    "losses_mo": { "min": 10, "max": 10, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 30, "max": 30, "note": "При термической обработке он не только вымывается, но и испаряется" },
+      "frying": { "min": 40, "max": 50, "note": "при жарке и длительном тушении могут достигать 40–50%." },
+      "stewing": { "min": 35, "max": 35, "note": "" },
+      "baking": { "min": 30, "max": 30, "note": "" },
+      "poaching": { "min": 20, "max": 20, "note": "" }
+    }
+  },
+  {
+    "substance": "cu",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 25, "max": 25, "note": "" },
+      "frying": { "min": 15, "max": 15, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 15, "max": 15, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "mn",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 15, "max": 15, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "se",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 15, "max": 15, "note": "при жарке мяса вместе с выделяющимся соком" },
+      "frying": { "min": 25, "max": 25, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 20, "max": 20, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "f",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 15, "max": 15, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 15, "max": 15, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "mo",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 15, "max": 15, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 15, "max": 15, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "co",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 20, "note": "" },
+      "frying": { "min": 15, "max": 15, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 15, "max": 15, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "b",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 25, "max": 25, "note": "" },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "cr",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 15, "max": 15, "note": "" },
+      "frying": { "min": 15, "max": 15, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 15, "max": 15, "note": "" },
+      "poaching": { "min": 10, "max": 10, "note": "" }
+    }
+  },
+  {
+    "substance": "protein",
+    "losses_mo": { "min": 2, "max": 5, "note": "удаление - обрезки мяса и рыбы" },
+    "cooking_methods": {
+      "boiling": { "min": 10, "max": 15, "note": "Часть белков (альбумины и глобулины) при нагревании переходит в раствор, образуя пену." },
+      "frying": { "min": 5, "max": 12, "note": "происходит денатурация, и белок «сворачивается», удерживая соки внутри" },
+      "stewing": { "min": 10, "max": 15, "note": "" },
+      "baking": { "min": 5, "max": 10, "note": "происходит денатурация, и белок «сворачивается», удерживая соки внутри" },
+      "poaching": { "min": 7, "max": 10, "note": "Часть белков (альбумины и глобулины) при нагревании переходит в раствор, образуя пену." }
+    }
+  },
+  {
+    "substance": "fat",
+    "losses_mo": { "min": 3, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 40, "note": "При варке жирного мяса до 40% жира вытапливается и переходит в бульон. Если вы сливаете бульон, вы теряете эти калории." },
+      "frying": { "min": 15, "max": 30, "note": "Собственный жир продукта вытапливается, но продукт впитывает жир извне" },
+      "stewing": { "min": 15, "max": 25, "note": "" },
+      "baking": { "min": 10, "max": 20, "note": "снижение жирности продукта — жир вытапливается, но не впитывается обратно, как при жарке" },
+      "poaching": { "min": 10, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "carbs",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 5, "max": 10, "note": "При варке крахмал клейстеризуется. Часть крахмала переходит в воду" },
+      "frying": { "min": 5, "max": 5, "note": "" },
+      "stewing": { "min": 10, "max": 10, "note": "" },
+      "baking": { "min": 5, "max": 5, "note": "" },
+      "poaching": { "min": 5, "max": 5, "note": "" }
+    }
+  },
+  {
+    "substance": "sugars",
+    "losses_mo": { "min": 5, "max": 5, "note": "" },
+    "cooking_methods": {
+      "boiling": { "min": 20, "max": 30, "note": "легко растворяются в воде." },
+      "frying": { "min": 10, "max": 10, "note": "" },
+      "stewing": { "min": 20, "max": 20, "note": "" },
+      "baking": { "min": 10, "max": 10, "note": "" },
+      "poaching": { "min": 15, "max": 15, "note": "" }
+    }
+  },
+  {
+    "substance": "fiber",
+    "losses_mo": { "min": 10, "max": 20, "note": "очистка кожуры" },
+    "cooking_methods": {
+      "boiling": { "min": 5, "max": 5, "note": "Термическая обработка лишь размягчает клетчатку, почти не меняя её количество, но делая её легче для усвоения." },
+      "frying": { "min": 5, "max": 5, "note": "Термическая обработка лишь размягчает клетчатку, почти не меняя её количество, но делая её легче для усвоения." },
+      "stewing": { "min": 5, "max": 5, "note": "Термическая обработка лишь размягчает клетчатку, почти не меняя её количество, но делая её легче для усвоения." },
+      "baking": { "min": 5, "max": 5, "note": "Термическая обработка лишь размягчает клетчатку, почти не меняя её количество, но делая её легче для усвоения." },
+      "poaching": { "min": 5, "max": 5, "note": "Термическая обработка лишь размягчает клетчатку, почти не меняя её количество, но делая её легче для усвоения." }
+    }
+  }
+]
